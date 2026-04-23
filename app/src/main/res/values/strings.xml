@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <resources>
+        <string-array name="opciones_spinner">
+            <item>Opción 1</item>
+            <item>Opción 2</item>
+            <item>Opción 3</item>
+        </string-array>
+    </resources>
+
+    <string-array name="opciones_array" />
+</resources>

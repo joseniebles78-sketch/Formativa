@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20dp"
+        android:gravity="center"
+        android:textColor="#1D71F4"
+        android:textStyle="bold"
+        android:text="Bienvenido querido usuario"
+    />
+
+    <EditText
+        android:id="@+id/nombre"
+        android:layout_width="279dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:hint="Ingresa tu nombre" />
+
+    <EditText
+        android:id="@+id/edad"
+        android:layout_width="279dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:hint="Ingresa tu edad" />
+
+    <Spinner
+        android:id="@+id/spinnerOpciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        />
+
+    <Button
+        android:id="@+id/btnGuardar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Guardar"/>
+
+
+</LinearLayout>
